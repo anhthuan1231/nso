@@ -1,2 +1,4 @@
-#key|type|starttime|endtime|notice
-bodaycon|admin|21:09 29/01/2026|00:00 31/12/2999|Key nè
+#key|type|start|end|notice
+y3DD8jkMw/3tbHwFUd88EQ==|QmE1xrtUjvVIAH9bTclKKQ==|21:09 29/01/2026|00:00 31/12/2999|Key nè
+#key|type|start|end|notice
+mwB46X5hq+8iL9SProys/w==|VUVFZePfukboIrS5+hkszg==|03:04 01/05/2026|03:04 31/05/2026|Active
